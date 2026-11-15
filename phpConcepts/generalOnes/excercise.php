@@ -159,6 +159,20 @@ $Profile = array(
 $json = json_encode($Profile);
 echo $json;
 
+echo "<br/>";
+$m=25;
+var_dump($m);
+
+echo "<br/>";
+class Car {
+    function Car(){
+        $this->model = "BMW";
+    }
+}
+//create an object
+$car1 = new Car();
+echo $car1->Car();
+
 
 ?>
 <form method="post">  
