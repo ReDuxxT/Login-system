@@ -353,6 +353,8 @@ For a group of checkboxes, use `[]` in the field name:
 ```html
 <input type="checkbox" name="topics[]" value="php">
 <input type="checkbox" name="topics[]" value="mysql">
+
+//
 ```
 
 Read and validate the array:
