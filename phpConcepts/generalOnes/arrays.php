@@ -104,6 +104,10 @@ print_r($inputArray); // Output: Array ( [0] => 1 [1] => 2 [2] => 3 [3] => 4 [4]
 
 
 //30. array_rand()
+  //it returns one or more random keys from an array.
+  // It takes two parameters: the input array and the number of random keys to return.
+
+
 //31. array_reduce()
    //it reduces an array to a single value using a callback function.   
    // It takes three parameters: the input array, the callback function, and an optional initial value.
