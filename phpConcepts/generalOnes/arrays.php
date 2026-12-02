@@ -83,7 +83,7 @@ print_r($namesColumn); // Output: Array ( [0] => John [1] => Jane [2] => Doe )
 //24. array_merge_recursive()
 //25. array_multisort()
       //it sorts multiple arrays or multi-dimensional arrays based on one or more columns.     
-      
+      // It takes one or more arrays as parameters and sorts them in place. 
 
 
 //26. array_pad()
