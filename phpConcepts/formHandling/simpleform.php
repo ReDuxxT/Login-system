@@ -44,7 +44,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 }   
 ?>
 
-
+//
 //all superglobals in php
 //1. $_GET: Used to collect data sent via the GET method.
 //2. $_POST: Used to collect data sent via the POST method.
