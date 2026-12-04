@@ -8,10 +8,10 @@
     //code to be executed if both conditions are false
 } -->
 
-
-
-
 //
+
+
+
 
 $score = 85; // Example score
 
