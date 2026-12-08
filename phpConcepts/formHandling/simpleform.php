@@ -53,3 +53,4 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 //5. $_SESSION: Used to store and retrieve session variables.
 //6. $_COOKIE: Used to store and retrieve cookie values.
 //7. $_FILES: Used to handle file uploads.
+//
