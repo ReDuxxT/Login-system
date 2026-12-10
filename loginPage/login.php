@@ -39,5 +39,5 @@
         die("invalid request method.");
      }
 
-//
+
 ?>
