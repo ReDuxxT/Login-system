@@ -7,5 +7,6 @@ echo "<ul>";
 echo "<li><strong>GET:</strong> The GET method appends form data to the URL in name/value pairs. It is suitable for non-sensitive data and has a size limitation.</li>";
 echo "<li><strong>POST:</strong> The POST method sends form data in the HTTP request body. It is suitable for sensitive data and does not have size limitations.</li>";
 echo "</ul>";
+//
 ?>
 
